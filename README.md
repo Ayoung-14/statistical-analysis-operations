@@ -41,7 +41,7 @@ Open `Assesment_2.mlx` in MATLAB (R2024a or later recommended) and run all secti
 
 | Analysis | Key Finding |
 |----------|-------------|
-| Logistics regression | R² = 0.99; WLS addresses heteroscedasticity detected by Breusch–Pagan test |
+| Logistics Bill Regression | R² = 0.99; WLS addresses heteroscedasticity detected by Breusch–Pagan test |
 | Two-way ANOVA | Line speed significantly affects fill deviation; carbonation does not |
 | Poisson model | 80.9% chance of ≤ 3 breakdowns per shift; 1.1% chance of zero over a full day |
 | Welch's t-test | Computer-assisted training borderline faster (p = 0.06) but not significant at α = 0.05 |
